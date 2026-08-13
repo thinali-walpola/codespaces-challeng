@@ -1,0 +1,12 @@
+{
+    "name": "GitHub Codespaces Challenge",
+
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ritwickdey.LiveServer",
+                "formulahendry.auto-rename-tag"
+            ]
+        }
+    }
+}
